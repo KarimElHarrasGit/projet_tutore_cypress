@@ -1,0 +1,14 @@
+{
+    "prenom": "Lucas",
+    "nom": "Bernard",
+    "password": "fez553zefvez",
+    "confirmPassword": "fez553zefvez",
+    "adresse": "Quartier Malabata, Résidence Dar Tanja",
+    "pays": "Maroc",
+    "ville": "Tanger",
+    "codePostal": "90000",
+    "passport": "20GH67834",
+    "cin": "N672345",
+    "dateNaissance": "1988-07-19",
+    "tel": "0655789234"
+}

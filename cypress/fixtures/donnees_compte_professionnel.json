@@ -1,0 +1,17 @@
+{
+    "prenom": "Thomas",
+    "nom": "Dubois",
+    "password": "fez553zefvez",
+    "confirmPassword": "fez553zefvez",
+    "adresse": "Boulevard Mohammed VI, Résidence Al Karama, Apt 12",
+    "pays": "Maroc",
+    "ville": "Tanger",
+    "codePostal": "90000",
+    "passport": "18FR45892",
+    "cin": "KB148756",
+    "dateNaissance": "1985-06-15",
+    "tel": "0661234567",
+    "siret": "85234567800012",
+    "nombreSalarie": "50-100",
+    "raisonSociale": "SARL"
+}

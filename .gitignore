@@ -1,0 +1,102 @@
+# ==========================================
+# CREDENTIALS ET FICHIERS SENSIBLES
+# ==========================================
+
+
+# Fichier de connexion contenant les identifiants admin
+cypress/fixtures/identifiants_admin.json
+
+# Autres fichiers d'environnement sensibles
+cypress.env.json
+.env
+.env.local
+.env.*.local
+.as-a.ini
+
+# Fichiers de configuration avec credentials
+**/credentials.json
+**/secrets.json
+**/config.local.js
+**/config.local.ts
+
+
+# ==========================================
+# Node.js Dependencies
+# ==========================================
+
+# Dépendances installées via npm
+node_modules/
+
+# Logs npm
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+
+
+# ==========================================
+# Cypress - Fichiers générés
+# ==========================================
+
+# Screenshots des tests échoués
+cypress/screenshots/
+
+# Vidéos des exécutions de tests
+cypress/videos/
+
+# Fichiers téléchargés pendant les tests
+cypress/downloads/
+
+# Résultats des tests
+cypress/results/
+test-results/
+cypress/reports/
+
+# Cache Cypress
+.cypress-cache/
+
+
+# ==========================================
+# IDE et Éditeurs
+# ==========================================
+
+# Visual Studio Code
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+
+
+# ==========================================
+# Fichiers temporaires et logs
+# ==========================================
+
+# Logs généraux
+*.log
+logs/
+*.log.*
+
+# Fichiers temporaires
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+
+# Coverage reports
+coverage/
+.nyc_output/
+*.lcov
+
+
+# ==========================================
+# Build et Distribution
+# ==========================================
+
+# Dossiers de build
+dist/
+build/
+out/
+
+# Fichiers compilés
+*.js.map
+*.css.map
